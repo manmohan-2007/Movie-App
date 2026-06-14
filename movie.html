@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Movie Guide App</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="movie.css">
+    </head>
+    <body>
+        <nav>
+    <div class="navbar">
+        <div class="logo">
+            <h1>Movie Guide App</h1>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#" onclick="goBack()">🏠 Home</a></li>
+            
+            <li><a href="#" onclick="showFavorites()">❤️ Favorites</a></li>
+            <li><a href="#" onclick="logout()">🚪 Logout</a></li>
+        </ul>
+
+        <div class="search-container">
+            <form class="form">
+                <input type="text" placeholder="Search Movie" class="inputBox">
+                <button type="submit" class="search">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+        <main>
+            <section>
+                <div class="movie-container noBackground">
+                    <h2>Search Movie Details Here</h2>
+                    <!-- <div class="movie-poster"></div>
+                    <div class="movie-details"></div> -->
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <a href="https://twitter.com" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://t.me" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+        </footer>
+        
+        <script src="movie.js"></script>
+    </body>
+</html>
+
+<!-- <p>&copy; 2025 Movie Guide App</p> -->
